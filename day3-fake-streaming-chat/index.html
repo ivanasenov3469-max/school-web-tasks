@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Streaming Chat System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔴 Fake Streaming Chat</h1>
+            <div class="header-stats">
+                <div class="stat">
+                    <span id="viewerCount">0</span> 
+                    <span class="stat-label">viewers</span>
+                </div>
+                <div class="stat">
+                    <span id="totalDonations">$0</span> 
+                    <span class="stat-label">donations</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stream-goal">
+            <div class="goal-label">Today's Goal: $5,000</div>
+            <div class="goal-bar">
+                <div class="goal-progress" id="goalProgress" style="width: 0%"></div>
+            </div>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">▶ START CHAT</button>
+            <button id="stopBtn" class="btn btn-secondary" disabled>⏹ STOP CHAT</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

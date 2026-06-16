@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Budget App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">Day 5 Project</p>
+                <h1>Family Budget App</h1>
+            </div>
+            <section class="balance-card" aria-label="Budget summary">
+                <span>Balance</span>
+                <strong id="balance">$0.00</strong>
+            </section>
+        </header>
+
+        <section class="summary-grid" aria-label="Totals">
+            <article>
+                <span>Total Income</span>
+                <strong id="incomeTotal">$0.00</strong>
+            </article>
+            <article>
+                <span>Total Expenses</span>
+                <strong id="expenseTotal">$0.00</strong>
+            </article>
+        </section>
+
+        <section class="forms-grid">
+            <form id="expenseForm" class="panel">
+                <h2>Add Expense</h2>
+                <label>
+                    Description
+                    <input id="expenseDescription" type="text" placeholder="Groceries" required>
+                </label>
+                <label>
+                    Amount
+                    <input id="expenseAmount" type="number" min="0.01" step="0.01" placeholder="25.00" required>
+                </label>
+                <label>
+                    Category
+                    <select id="expenseCategory" required>
+                        <option value="Food">Food</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Entertainment">Entertainment</option>
+                    </select>
+                </label>
+                <button type="submit">Add Expense</button>
+            </form>
+
+            <form id="incomeForm" class="panel">
+                <h2>Add Income</h2>
+                <label>
+                    Description
+                    <input id="incomeDescription" type="text" placeholder="Salary" required>
+                </label>
+                <label>
+                    Amount
+                    <input id="incomeAmount" type="number" min="0.01" step="0.01" placeholder="500.00" required>
+                </label>
+                <button type="submit">Add Income</button>
+            </form>
+        </section>
+
+        <section class="lists-grid">
+            <article class="panel">
+                <h2>Expenses</h2>
+                <ul id="expenseList" class="entry-list"></ul>
+            </article>
+            <article class="panel">
+                <h2>Income</h2>
+                <ul id="incomeList" class="entry-list"></ul>
+            </article>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
